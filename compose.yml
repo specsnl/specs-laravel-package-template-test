@@ -3,7 +3,7 @@ volumes:
 
 services:
   php:
-    image: ghcr.io/specsnl/php85/builder:0.7.0
+    image: ghcr.io/specsnl/php85/builder:0.7.1
     user: ${FIXUID:-1000}:${FIXGID:-1000}
     entrypoint: ["fixuid", "-q"]
     command: ["bash"]
